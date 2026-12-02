@@ -1,5 +1,5 @@
 ---
-name: pre-commit checks
+name: lint checks
 "on":
   pull_request:
   push:
