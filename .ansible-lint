@@ -2,7 +2,6 @@
 exclude_paths:
   - .github/
   - .vscode/
-  - .pre-commit-config.yaml
   - .yamllint
 
 enable_list:
